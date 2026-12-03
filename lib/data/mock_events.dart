@@ -1,0 +1,82 @@
+import 'package:flutter/material.dart';
+
+import '../models/campus_event.dart';
+
+const List<CampusEvent> mockEvents = [
+  CampusEvent(
+    title: 'CITE Summit 2026',
+    category: 'Technology',
+    date: 'Dec 12, 2026',
+    venue: 'CSU Gymnasium',
+    description: 'A campus technology summit with student research demos, industry talks and a hackathon.',
+    attendees: 186,
+    seats: 220,
+    color: Color(0xFF3B82F6),
+    icon: Icons.memory_rounded,
+  ),
+  CampusEvent(
+    title: 'Acoustic Night',
+    category: 'Music',
+    date: 'Dec 15, 2026',
+    venue: 'Amphitheater',
+    description: 'An open-air acoustic showcase featuring student bands and guest performers.',
+    attendees: 142,
+    seats: 200,
+    color: Color(0xFF8B5CF6),
+    icon: Icons.music_note_rounded,
+  ),
+  CampusEvent(
+    title: 'Startup Pitch Day',
+    category: 'Business',
+    date: 'Jan 09, 2027',
+    venue: 'CEIT AVR',
+    description: 'Student founders pitch their ventures to a panel of alumni and local investors.',
+    attendees: 98,
+    seats: 150,
+    color: Color(0xFFEC4899),
+    icon: Icons.rocket_launch_rounded,
+  ),
+  CampusEvent(
+    title: 'Green Campus Cleanup',
+    category: 'Community',
+    date: 'Jan 16, 2027',
+    venue: 'CSU Grounds',
+    description: 'A volunteer cleanup and tree-planting drive across the campus grounds.',
+    attendees: 74,
+    seats: 120,
+    color: Color(0xFF34D399),
+    icon: Icons.eco_rounded,
+  ),
+  CampusEvent(
+    title: 'Intramurals 2027',
+    category: 'Sports',
+    date: 'Feb 02, 2027',
+    venue: 'CSU Oval',
+    description: 'The annual inter-college sports festival with basketball, volleyball and track events.',
+    attendees: 310,
+    seats: 500,
+    color: Color(0xFFFBBF24),
+    icon: Icons.sports_basketball_rounded,
+  ),
+  CampusEvent(
+    title: 'Career Fair',
+    category: 'Career',
+    date: 'Feb 20, 2027',
+    venue: 'Library Atrium',
+    description: 'Meet recruiters, polish your resume and explore internships and entry-level roles.',
+    attendees: 205,
+    seats: 300,
+    color: Color(0xFF22D3EE),
+    icon: Icons.work_outline_rounded,
+  ),
+];
+
+const List<String> eventCategories = [
+  'All',
+  'Technology',
+  'Music',
+  'Business',
+  'Community',
+  'Sports',
+  'Career',
+];
